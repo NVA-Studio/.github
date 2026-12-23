@@ -1,6 +1,6 @@
-<a href="https://nva-studio.store"><img src="banner.jpg" alt="NVA Studio: FiveM scripts" width="100%" /></a>
+<a href="https://nva-studio.store"><img src="header.svg" alt="NVA Studio: FiveM scripts and tools for QBox, QBCore, ESX and Standalone" width="100%" /></a>
 
-FiveM scripts and tools for **QBox, QBCore, ESX and Standalone**. Keyboard-first menus and roleplay systems, built on one shared UI library, delivered straight to your Cfx.re account.
+Free tools and premium scripts, delivered straight to your Cfx.re account. Support 24/7 on Discord.
 
 **[Store](https://nva-studio.store)** · **[Docs](https://nva-studio.store/docs)** · **[Discord](https://discord.gg/RpmfNkMaTZ)** · **[YouTube](https://www.youtube.com/@NextVisionaryArts)** · **[X](https://x.com/NVAStudioFiveM)**
 
