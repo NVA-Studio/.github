@@ -51,6 +51,14 @@
       <sub><a href="https://nva-studio.store/docs/chat">Docs</a></sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="3">
+      <a href="https://nva-studio.store/products/rockstar"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/197a2c689bd3ea7a93850ac82ee161e90f350419.webp" alt="NVA Rockstar" width="33%" /></a><br />
+      <a href="https://nva-studio.store/products/rockstar"><b>NVA Rockstar</b></a><br />
+      <sub>Record clips and open the Rockstar Editor</sub><br />
+      <sub><a href="https://nva-studio.store/docs/rockstar">Docs</a> · <a href="https://github.com/NVA-Studio/nva_rockstar">Source</a></sub>
+    </td>
+  </tr>
 </table>
 
 <br />
